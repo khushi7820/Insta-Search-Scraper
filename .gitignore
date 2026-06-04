@@ -1,0 +1,35 @@
+instagramautoflow/internal/instagramautoflow-765902aa2dae.json
+# Sensitive
+*.json
+instagramautoflow-*.json
+
+# Build outputs
+dist/
+build/
+*.spec
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Screenshots
+screenshots/
+*.png
+*.xml
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Personal settings
+settings.json
+# Big files / archives
+*.zip
+*.rar
+*.7z
+screenshotszip.zip
